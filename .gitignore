@@ -2,3 +2,9 @@ node_modules/
 _*.html
 .claude/
 _помощники/
+
+# Секреты и личные настройки — никогда не отправлять на GitHub
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
